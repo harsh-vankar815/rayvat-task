@@ -1,4 +1,4 @@
-const { default: mongoose } = require('mongoose');
+const mongoose = require('mongoose');
 const Event = require('../models/Event');
 const fs = require('fs');
 const path = require('path');

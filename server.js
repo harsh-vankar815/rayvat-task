@@ -2,7 +2,7 @@ const express = require('express')
 const mongoose = require('mongoose')
 const connectDB = require('./config/db')
 const morgan = require('morgan')
-const { default: helmet } = require('helmet')
+const helmet = require('helmet')
 require('dotenv').config()
 
 const PORT  =  process.env.PORT || 5000
